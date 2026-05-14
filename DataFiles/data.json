@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Name": "Config",
+    "Category": "System",
+    "Content": "{\"app\":\"Corason\",\"version\":1,\"settings\":{\"theme\":\"light\",\"language\":\"uk\"}}",
+    "CreatedAt": "2026-05-14T10:00:00",
+    "UpdatedAt": "2026-05-14T10:00:00",
+    "Priority": 1
+  },
+  {
+    "Id": 2,
+    "Name": "StudentProfile",
+    "Category": "Users",
+    "Content": "{\"name\":\"Nazar\",\"course\":2,\"group\":\"KN-21\"}",
+    "CreatedAt": "2026-05-14T10:00:00",
+    "UpdatedAt": "2026-05-14T10:00:00",
+    "Priority": 2
+  }
+]
